@@ -94,7 +94,7 @@
     { code: "03-05", line: "03", name: "85g Complete Cat Meat Chunks in Gravy Retort Pouch (4-Layer Barrier)", pack: "48 pouches/ctn", cbm: 0.016, kg: 4.8 },
     { code: "03-06", line: "03", name: "15g Hand-Fed Pure Meat Lickable Cat Treat Tubes (0% Starch/Dye)", pack: "50 packs x 4 tubes (200/ctn)", cbm: 0.024, kg: 3.8 },
 
-    { code: "04-01", line: "04", name: "65°C Slow-Baked Whole Hand-Shredded Chicken Breast Jerky (0% Glycerin)", pack: "2x5kg bulk or 30x200g OEM", cbm: 0.044, kg: 10.8 },
+    { code: "04-01", line: "04", name: "65°C Slow-Baked Whole Hand-Shredded Chicken Breast Jerky (0% Glycerin)", pack: "10kg Bulk Master (2x5kg · 6kg OEM opt.)", cbm: 0.044, kg: 10.8 },
     { code: "04-02", line: "04", name: "65°C Slow-Baked Tender Duck Breast Strips (Puppy & Senior Friendly)", pack: "30x200g OEM zipper pouch/ctn", cbm: 0.044, kg: 6.9 },
     { code: "04-03", line: "04", name: "Hand-Wrapped Chicken Breast & Sweet Potato High-Fiber Dental Rolls", pack: "24x250g window pouch/ctn", cbm: 0.042, kg: 6.8 },
     { code: "04-04", line: "04", name: "100% Rawhide-Free Digestible Collagen Calcium Sticks Wrapped w/ Chicken", pack: "24x250g OEM pouch/ctn", cbm: 0.042, kg: 6.8 },
@@ -102,9 +102,9 @@
     { code: "04-06", line: "04", name: "Low-Temp Air-Dried Grass-Fed Beef Trachea & Tendon Natural Chews", pack: "20x300g bulk pouch/ctn", cbm: 0.052, kg: 6.9 }
   ];
 
-  const TRIAL_PRESET = { "01-01": 4, "02-01": 3, "03-01": 4, "04-01": 3 };
-  const GP20_PRESET = { "01-01": 120, "01-02": 80, "02-01": 110, "02-04": 80, "03-01": 220, "03-06": 120, "04-01": 70 };
-  const HQ40_PRESET = { "01-01": 260, "01-02": 180, "01-05": 110, "02-01": 220, "02-02": 140, "02-04": 150, "03-01": 480, "03-06": 260, "04-01": 150, "04-04": 120 };
+  const TRIAL_PRESET = { "01-01": 3, "02-01": 2, "03-01": 3, "04-01": 2 };
+  const GP20_PRESET = { "01-01": 100, "01-02": 70, "02-01": 95, "02-04": 70, "03-01": 195, "03-06": 105, "04-01": 60 };
+  const HQ40_PRESET = { "01-01": 200, "01-02": 140, "01-05": 85, "02-01": 170, "02-02": 110, "02-04": 115, "03-01": 360, "03-06": 200, "04-01": 115, "04-04": 90 };
 
   const state = {
     bom: Object.assign({}, TRIAL_PRESET),
@@ -766,6 +766,7 @@
 
     document.querySelectorAll("dialog.wb-dialog").forEach((dlg) => {
       dlg.addEventListener("close", () => {
+      if (document.querySelectorAll("dialog[open]").length > 0) return;
         state.modalOpen = false;
         document.documentElement.classList.remove("modal-open");
         document.body.classList.remove("modal-open");
@@ -881,3 +882,5 @@
     init();
   }
 })();
+
+document.querySelectorAll("dialog").forEach(d => d.addEventListener("close", () => { if (document.querySelectorAll("dialog[open]").length === 0) { state.modalOpen = false; document.documentElement.classList.remove("modal-open"); document.body.classList.remove("modal-open"); } }));

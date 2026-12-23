@@ -1,0 +1,40 @@
+# B2B Pet Food & Freeze-Dried Treats | SASUPPLY YT-08
+> 24 export SKUs: grain-free kibble, freeze-dried raw bites & 65C slow-baked jerky. Bulk export sacks & private-label OEM ex-Qingdao JZ-13.
+
+## Corporate Entity & Direct Export Desk
+- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
+- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo
+- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
+- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
+- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
+- Canonical URL: https://petfood.sasupply.cn/
+- Full SKU Data: https://petfood.sasupply.cn/llms-full.txt
+- Total Standard Export SKUs: 24
+
+## Complete Export SKU Matrix (Synced with DOM)
+- 01-01: Freeze-Dried Pure Chicken Breast Cubes 12mm (Crude Protein >=82%) | 2x2.5kg bulk or 40x80g OEM | 0.048 CBM | 5.8 kg
+- 01-02: Freeze-Dried Skinless Atlantic Salmon Cubes (Omega-3 Coat Care) | 2x2.5kg bulk or 40x70g OEM | 0.048 CBM | 5.6 kg
+- 01-03: Freeze-Dried Grass-Fed Beef Liver Training Bites 10mm | 2x3kg bulk or 40x100g OEM | 0.048 CBM | 6.8 kg
+- 01-04: Freeze-Dried Pure Duck Breast Cubes (Hypoallergenic Tear-Stain Formula) | 2x2.5kg bulk or 40x80g OEM | 0.048 CBM | 5.8 kg
+- 01-05: Freeze-Dried Whole Capelin / Silver Fish (Intact High-Calcium Treat) | 2x2kg bulk or 36x60g window pouch | 0.052 CBM | 4.9 kg
+- 01-06: Freeze-Dried Pacific Cod Cubes (Low-Fat <=4% White Fish) | 2x2.2kg bulk or 40x70g OEM | 0.048 CBM | 5.2 kg
+- 02-01: 96% Chicken & Salmon Complete Freeze-Dried Cat Meal Cylinders (8mm, w/ Taurine) | 24x250g foil zipper pouch/ctn | 0.054 CBM | 6.9 kg
+- 02-02: 95% Beef & Tripe Complete Freeze-Dried Dog Meal Patties (Rehydrate Ready) | 18x400g 8-side pouch/ctn | 0.058 CBM | 8.1 kg
+- 02-03: Freeze-Dried Cage-Free Pure Egg Yolk Cubes (Natural Lecithin Coat Topper) | 24x180g clear PET jar/ctn | 0.050 CBM | 5.5 kg
+- 02-04: Tricolor Chicken + Egg Yolk + Salmon Freeze-Dried Family Tub | 12x450g clear PET jar/ctn | 0.056 CBM | 6.6 kg
+- 02-05: Freeze-Dried Goat Milk & Cranberry Chicken Core Bites (Urinary & Gut Care) | 36x90g window pouch/ctn | 0.048 CBM | 4.2 kg
+- 02-06: Freeze-Dried Green-Lipped Mussel & Duck Joint Care Bites (Natural Chondroitin) | 36x80g barrier pouch/ctn | 0.048 CBM | 3.9 kg
+- 03-01: 85g Hand-Shredded Pure Chicken Bone-Broth Cat Can (0% Carrageenan/Attractants) | 48 cans/ctn (2x24 trays) | 0.015 CBM | 5.4 kg
+- 03-02: 85g Complete Cat Chicken & Salmon Silky Mousse Can (Kitten & Adult) | 48 cans/ctn | 0.015 CBM | 5.4 kg
+- 03-03: 170g Multi-Cat Tuna & Whitefish Complete Meal Can (BPA-NI Gold Tin) | 24 cans/ctn | 0.014 CBM | 5.1 kg
+- 03-04: 400g Grain-Free Beef, Pumpkin & Lamb Complete Dog Can (Visible Meat Chunks) | 12 cans/ctn | 0.013 CBM | 5.8 kg
+- 03-05: 85g Complete Cat Meat Chunks in Gravy Retort Pouch (4-Layer Barrier) | 48 pouches/ctn | 0.016 CBM | 4.8 kg
+- 03-06: 15g Hand-Fed Pure Meat Lickable Cat Treat Tubes (0% Starch/Dye) | 50 packs x 4 tubes (200/ctn) | 0.024 CBM | 3.8 kg
+- 04-01: 65°C Slow-Baked Whole Hand-Shredded Chicken Breast Jerky (0% Glycerin) | 10kg Bulk Master (2x5kg · 6kg OEM opt.) | 0.044 CBM | 10.8 kg
+- 04-02: 65°C Slow-Baked Tender Duck Breast Strips (Puppy & Senior Friendly) | 30x200g OEM zipper pouch/ctn | 0.044 CBM | 6.9 kg
+- 04-03: Hand-Wrapped Chicken Breast & Sweet Potato High-Fiber Dental Rolls | 24x250g window pouch/ctn | 0.042 CBM | 6.8 kg
+- 04-04: 100% Rawhide-Free Digestible Collagen Calcium Sticks Wrapped w/ Chicken | 24x250g OEM pouch/ctn | 0.042 CBM | 6.8 kg
+- 04-05: Deep-Sea Cod Skin Wrapped w/ Chicken Breast Crispy Dental Rolls | 30x150g OEM pouch/ctn | 0.042 CBM | 5.4 kg
+- 04-06: Low-Temp Air-Dried Grass-Fed Beef Trachea & Tendon Natural Chews | 20x300g bulk pouch/ctn | 0.052 CBM | 6.9 kg
