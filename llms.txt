@@ -1,14 +1,30 @@
-# B2B Pet Food & Freeze-Dried Treats | SASUPPLY YT-08
-> 24 export SKUs: grain-free kibble, freeze-dried raw bites & 65C slow-baked jerky. Bulk export sacks & private-label OEM ex-Qingdao JZ-13.
+# SASUPPLY YT-08 Clean-Label Pet Food & Freeze-Dried Treats
+> Export 24 clean-label pet food SKUs: -35°C freeze-dried meat, AAFCO 96% raw-prey meals, EU 2024/3190 BPA-NI wet cans, and 65°C jerky OEM with CIQ certs.
 
-## Corporate Entity & Direct Export Desk
-- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
-- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
-- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://petfood.sasupply.cn/
-- Full SKU Data: https://petfood.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 24
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Consolidation & Settlement: 30/40/30 AQL 2.5 milestone settlement via Qingdao Jiaozhou JZ-13 (1,600 m2, ~35 min to Qingdao Qianwan Port)
+
+## 4 Flagship Product Lines
+- Line 01 (-35°C Freeze-Dried Pure Meat): Single-Ingredient Freeze-Dried Meat & Marine Treats - 5:1 fresh-to-freeze-dried concentration, crude protein >= 82%, crude fat <= 6% (Pacific cod <= 4%), moisture <= 3.5%, non-irradiated Aw <= 0.25, 15-second warm-water rehydration, 0% attractants; packed in 2x2.5kg (or 2x2kg-2x3kg) bulk vacuum foil liners or 36-40 retail OEM pouches/ctn (0.048-0.052 CBM/ctn; trial from 4 ctns, OEM quick-order 40 ctns).
+- Line 02 (AAFCO & FEDIAF 96% Raw-Prey): Complete Freeze-Dried Meals, Egg Yolk & Functional Toppers - 96% meat, heart, liver, and micro-cartilage balanced with 4% natural taurine, vitamins, cage-free egg yolk lecithin, cranberry-goat milk urinary actives, and green-lipped mussel chondroitin; 8mm x 14mm cat cylinders & rehydrate-ready dog patties in 24x250g foil zipper pouches, 18x400g 8-side pouches, 24x180g/12x450g clear PET jars, or 36x80-90g pouches (0.048-0.058 CBM/ctn; trial from 4 ctns, OEM quick-order 30 ctns).
+- Line 03 (EU 2024/3190 BPA-NI Wet Food): BPA-NI Pull-Tab Cans, Retort Pouches & Lickable Tubes - brushed-gold EU 2024/3190 BPA-NI tins (70g, 85g, 170g, 400g), 85g 4-layer barrier gravy retort pouches, and 15g puree squeeze tubes; 0% carrageenan, 0% guar gum, 0% starch, 0% artificial dyes or chemical attractants (0.013-0.024 CBM/ctn; trial from 10 ctns, OEM quick-order 80 ctns).
+- Line 04 (16H 65°C Slow-Baked & Chews): Gentle Slow-Baked Pure Jerky & Rawhide-Free Dental Chews - 16-hour 65°C dehydrated whole chicken/duck breast strips (0% glycerin, 0% wheat, 0% soy) plus 100% rawhide-free bovine collagen calcium sticks, sweet potato dental rolls, deep-sea cod skin wraps, and low-temp air-dried beef trachea/tendon; packed in 10kg bulk master cartons (2x5kg; 6kg OEM option) or 20-30 retail OEM pouches/ctn (0.042-0.052 CBM/ctn; trial from 4 ctns, OEM quick-order 40 ctns).
+
+## Verified Standards & Quality Control
+- AAFCO & FEDIAF All-Life-Stage Nutritional Profiles (Line 02 complete raw-prey meals & Stage 3 nutrient verification)
+- EU Regulation 2024/3190 BPA-NI (Bisphenol-A Non-Intent) Can Coating Validation (Line 03 brushed-gold 70g/85g/170g/400g pull-tab tins)
+- Non-Irradiated Export Microbiology Standard: Zero Gamma Irradiation with Moisture <= 3.5% & Water Activity Aw <= 0.25 (EU, UK, and AU import compliant)
+- China Customs CIQ Export Veterinary Health Certificate & Shandong Export Veterinary Registration (for US, EU, UK, CA, and AU clearance; exact GACC/CIQ plant number not in DOM - [TODO_FIRST_PARTY_DATA])
+- HACCP, BRCGS, and FDA Facility Registration (claimed in Stage 3 QC & RFQ dossier without published registration IDs - lock certificate IDs behind [TODO_FIRST_PARTY_DATA])
+- MSC-Traceable Marine Raw Material Sourcing (Atlantic salmon & Pacific cod) + Zero-Antibiotic / Melamine-Free / Dye-Free Intake Screening
+- Salmonella & Listeria PCR Zero-Detection Batch Release + On-Site AQL 2.5 Pre-Shipment Inspection (tied to 40% milestone payment release)
+
+## Technical Procurement & FCL Insights
+- https://petfood.sasupply.cn/insights/
+- https://petfood.sasupply.cn/insights/freeze-dried-vs-slow-baked-bpa-ni-pet-food-specs/
+- https://petfood.sasupply.cn/insights/non-irradiated-pet-food-eu-bpa-ni-ciq-export-dossier/
+- https://petfood.sasupply.cn/insights/pet-food-20gp-40hq-mixed-container-cbm-loading-guide/
