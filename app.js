@@ -573,7 +573,7 @@
 
     const lines = [
       "SASUPPLY YT-08 EXPORT PET FOOD & FREEZE-DRIED KITCHEN RFQ",
-      "Supplier Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
+      "Supplier Entity: SASUPPLY Co., Ltd. | Qingdao Huicai Supply Co., Ltd.",
       "Trade Terms: " + state.incoterm,
       "Consolidation Hub: Qingdao Jiaozhou JZ-13 (35 min to Qingdao Qianwan Port CNTAO)",
       "Co-Load Request: " + (coLoadItems.length ? coLoadItems.join(" + ") : "Standalone YT-08 Pet Food Shipment"),
