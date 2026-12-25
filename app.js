@@ -1,3 +1,4 @@
+const __yieldToMain = () => (globalThis.scheduler && typeof globalThis.scheduler.yield === "function") ? globalThis.scheduler.yield() : new Promise((r) => setTimeout(r, 0));
 (() => {
   "use strict";
 
@@ -162,7 +163,7 @@
         el.dataset.hydrated = "1";
         resolve();
       };
-      img.addEventListener("load", done, { once: true });
+      img.addEventListener("load", () => { if (typeof img.decode === "function") img.decode().then(done).catch(done); else done(); }, { once: true });
       img.addEventListener("error", done, { once: true });
       img.src = img.dataset.src;
       img.removeAttribute("data-src");
@@ -187,9 +188,11 @@
     }
     await preloadGroup("t1");
     await preloadGroup("g0");
-    await preloadGroup("g1");
-    await preloadGroup("g2");
-    await preloadGroup("g3");
+    const _ric = window.requestIdleCallback || ((fn) => setTimeout(fn, 180));
+    const _idle = () => new Promise((r) => _ric(() => r(), { timeout: 2200 }));
+    await _idle(); await preloadGroup("g1");
+    await _idle(); await preloadGroup("g2");
+    await _idle(); await preloadGroup("g3");
   }
 
   function getProgress() {
@@ -531,7 +534,7 @@
       const qty = state.bom[s.code] || 0;
       return `
         <tr>
-          <td class="sku-code-cell">${s.code}</td>
+          <th scope="row" class="sku-code-cell">${s.code}</th>
           <td>${s.name}</td>
           <td>${s.pack}</td>
           <td>${s.cbm.toFixed(3)} CBM</td>
@@ -771,9 +774,10 @@
         document.documentElement.classList.remove("modal-open");
         document.body.classList.remove("modal-open");
       });
-      dlg.addEventListener("click", (e) => {
-        if (e.target === dlg) closeAllDialogs();
-      });
+      let _od = false;
+      const _out = (ev) => { const r = dlg.getBoundingClientRect(); return ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom; };
+      dlg.addEventListener("pointerdown", (e) => { _od = (e.target === dlg) && _out(e); });
+      dlg.addEventListener("pointerup", (e) => { if (_od && e.target === dlg && _out(e)) closeAllDialogs(); _od = false; });
     });
 
     document.addEventListener("click", (e) => {
@@ -884,3 +888,5 @@
 })();
 
 document.querySelectorAll("dialog").forEach(d => d.addEventListener("close", () => { if (document.querySelectorAll("dialog[open]").length === 0) { state.modalOpen = false; document.documentElement.classList.remove("modal-open"); document.body.classList.remove("modal-open"); } }));
+
+;(function(){if('onscrollend' in window){window.addEventListener('scrollend',function(){document.documentElement.dataset.scrollState='idle';},{passive:true});}})();
